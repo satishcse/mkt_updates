@@ -2,13 +2,14 @@
 Tweezer_top_15m_Nifty								 
 ===================== 
 nsecode		close		per_chg		volume
-TATACONSUM		1143.1		-1.03		3338138
+SBIN		1137.2		-2.34		11374545
+JSWSTEEL		1339.0		0.5		1864282
 
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-INDIANB		935.25		0.58		1803344
-PIDILITIND		1602.0		0.45		1449458
-SUNTV		640.4		-0.05		942098
-RAINBOW		1260.3		-0.98		135805
-KPIL		1326.0		0.13		96301
+ICICIGI		1724.6		-1.07		668383
+NATCOPHARM		805.85		0.06		332920
+ULTRACEMCO		12640.0		-1.38		160297
+IKS		1605.9		-0.8		114715
+FACT		791.1		-1.0		74807
