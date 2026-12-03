@@ -2,9 +2,10 @@
 Tweezer_top_15m_Nifty								 
 ===================== 
 nsecode		close		per_chg		volume
-ONGC		223.15		0.97		7576858
+ONGC		223.15		0.97		7576983
 
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-GODREJIND		1048		-2.34		68679
+RHIM		353.8		-0.8		401707
+GODREJIND		1048.2		-2.32		69596
