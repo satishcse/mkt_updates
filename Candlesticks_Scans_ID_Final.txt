@@ -6,6 +6,7 @@ Tweezer_top_15m_Nifty
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-GRANULES		822.85		-0.72		248407
-NAVINFLUOR		10689.0		-0.89		140449
-GLAND		3430.4		-1.19		117819
+EIDPARRY		659.4		-0.2		212465
+NAVINFLUOR		10689.0		-0.89		140478
+BAJAJHLDNG		11934.0		-1.01		133790
+GLAND		3437.5		-0.99		119367
