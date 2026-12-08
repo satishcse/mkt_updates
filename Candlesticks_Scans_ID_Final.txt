@@ -1,15 +1,12 @@
 
 Tweezer_top_15m_Nifty								 
 ===================== 
-
+nsecode		close		per_chg		volume
+BAJAJ-AUTO		10270		1.18		467004
 
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-IIFL		541.05		-0.01		2376590
-GRAPHITE		820.0		-0.76		286469
-COLPAL		1730.0		-0.79		213342
-SIGNATURE		860.25		-0.84		207422
-TECHNOE		964.8		-1.22		124597
-POWERINDIA		31245.0		-3.15		98830
-ABBOTINDIA		27585.0		-0.63		3840
+ZENTEC		1896.6		-1.68		295413
+TECHNOE		953.0		-1.2		111303
+JKCEMENT		5149.0		0.66		24239
