@@ -6,7 +6,6 @@ Tweezer_top_15m_Nifty
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-VAML		389.4		-3.22		7504934
-KFINTECH		974.0		-0.51		694713
-TECHNOE		934.0		-1.69		202376
-BALKRISIND		2331.8		-0.37		159586
+VAML		389.4		-3.22		7532807
+TECHNOE		934.0		-1.69		226302
+BALKRISIND		2336.3		-0.18		159875
