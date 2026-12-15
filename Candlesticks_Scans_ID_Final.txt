@@ -2,13 +2,17 @@
 Tweezer_top_15m_Nifty								 
 ===================== 
 nsecode		close		per_chg		volume
-POWERGRID		262.0		-2.33		12614852
-HINDUNILVR		2173.3		-0.53		1261032
+POWERGRID		261.9		-2.37		12713400
+TCS		2639.2		0.94		2870883
+HINDUNILVR		2173.3		-0.53		1270467
 
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-TATATECH		697.2		-0.97		1003967
-PVRINOX		1672.4		-1.02		321219
-IKS		1560.1		-1.64		151589
-BHARTIHEXA		1493.3		-0.67		66373
+BLS		236.27		-1.76		1253421
+TATATECH		696.85		-1.02		1011790
+PVRINOX		1672.7		-1.0		322653
+CONCORDBIO		583.1		-3.53		318132
+RAINBOW		1298.9		-2.81		291573
+IKS		1559.7		-1.66		155774
+NAVA		532.45		-0.68		114573
