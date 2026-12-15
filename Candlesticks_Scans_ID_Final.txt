@@ -2,14 +2,13 @@
 Tweezer_top_15m_Nifty								 
 ===================== 
 nsecode		close		per_chg		volume
-INFY		1185		-1.58		13109626
+POWERGRID		262.0		-2.33		12614852
+HINDUNILVR		2173.3		-0.53		1261032
 
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-GLENMARK		2935.0		-2.8		1309045
-FRACTAL		828.95		-2.64		235344
-THERMAX		2678.9		0.2		156085
-ESCORTS		2517.0		-2.21		54031
-GLAXO		2875.2		-0.33		41178
-CAPLIPOINT		2052.8		-1.12		38523
+TATATECH		697.2		-0.97		1003967
+PVRINOX		1672.4		-1.02		321219
+IKS		1560.1		-1.64		151589
+BHARTIHEXA		1493.3		-0.67		66373
