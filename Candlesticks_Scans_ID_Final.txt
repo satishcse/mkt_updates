@@ -6,6 +6,8 @@ Tweezer_top_15m_Nifty
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-BHARATFORG		1930.5		-2.25		774837
-APARINDS		14667.0		-2.58		130872
-SHREECEM		23365.0		-1.56		16771
+ADANIENT		2419.0		-1.05		1256077
+BHARATFORG		1930.5		-2.25		777313
+APARINDS		14682.0		-2.48		131710
+SOLARINDS		19950.0		-0.75		122175
+CPPLUS		4349.9		-1.76		100664
