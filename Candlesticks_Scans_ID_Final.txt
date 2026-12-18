@@ -1,13 +1,9 @@
 
 Tweezer_top_15m_Nifty								 
 ===================== 
-nsecode		close		per_chg		volume
-ICICIBANK		1656		1.39		12014581
-ONGC		215		0.23		6788113
+
 
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-ADANIGREEN		1113.9		-1.56		2228284
-NAM-INDIA		1011.15		-1.25		1980436
-LALPATHLAB		2014.4		-0.27		387977
+360ONE		1244.8		-1.44		754229
