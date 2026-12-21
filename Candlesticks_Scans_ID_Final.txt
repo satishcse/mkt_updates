@@ -1,10 +1,13 @@
 
 Tweezer_top_15m_Nifty								 
 ===================== 
-
+nsecode		close		per_chg		volume
+HINDUNILVR		2171		-0.3		867026
 
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-VAML		348.0		-4.66		81864880
-360ONE		1244.8		-1.44		759251
+CHOLAFIN		1733.1		-1.56		881966
+HAVELLS		1057.2		-1.47		294266
+NAVINFLUOR		11724.0		-3.03		133867
+CPPLUS		4315.4		-2.71		132749
