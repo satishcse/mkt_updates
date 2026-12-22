@@ -2,12 +2,12 @@
 Tweezer_top_15m_Nifty								 
 ===================== 
 nsecode		close		per_chg		volume
-SBIN		1084.0		0.09		11132022
-BEL		425.3		-0.2		9477242
-AXISBANK		1399.6		0.51		4068199
-BAJFINANCE		1068.7		-1.5		3596891
+SBIN		1083.6		0.06		11191039
+BEL		425.25		-0.21		9520562
+AXISBANK		1398.9		0.46		4105487
+BAJFINANCE		1068.5		-1.52		3621592
 
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-WELCORP		2293.9		-2.9		500562
+WELCORP		2295.1		-2.85		503089
