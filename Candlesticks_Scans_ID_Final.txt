@@ -2,16 +2,13 @@
 Tweezer_top_15m_Nifty								 
 ===================== 
 nsecode		close		per_chg		volume
-SUNPHARMA		2154.3		0.2		1576524
+SBIN		1093.2		0.13		5885991
 
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-AUROPHARMA		1928.4		-1.72		1216373
-AVANTIFEED		797.55		-2.18		404340
-MPHASIS		2356.1		-1.13		318470
-CARTRADE		2445.6		-2.86		194172
-MGL		1110.0		-0.43		90517
-DOMS		2328.2		-3.54		59794
-THANGAMAYL		3394.6		-1.42		58090
-GLAXO		2731.9		-0.74		53633
+TATAELXSI		3732.4		-1.0		492963
+TITAN		4794.5		-1.04		331876
+SUMICHEM		345.5		-1.62		273265
+GABRIEL		1413.0		-2.05		104750
+BHARTIHEXA		1461.1		-2.25		96810
