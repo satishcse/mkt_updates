@@ -2,13 +2,12 @@
 Tweezer_top_15m_Nifty								 
 ===================== 
 nsecode		close		per_chg		volume
-ITC		296.0		-0.17		28950502
-TATASTEEL		158.07		-0.21		10052006
-RELIANCE		1229.5		0.06		6880063
-ADANIPORTS		1828.5		1.74		2634401
+ITC		296.0		-0.17		29396306
+TATASTEEL		158.06		-0.22		10082684
+RELIANCE		1228.7		-0.01		6892820
+ADANIPORTS		1827.9		1.7		2637214
 
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-OBEROIRLTY		1724.9		-1.99		167356
-PTCIL		24880.0		-2.3		12514
+SCHNEIDER		1037		-0.68		37987
