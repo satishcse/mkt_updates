@@ -2,15 +2,12 @@
 Tweezer_top_15m_Nifty								 
 ===================== 
 nsecode		close		per_chg		volume
-HDFCLIFE		583.65		-1.06		1064478
+HDFCLIFE		584.1		-0.98		1069981
 
 Bullish_Hammer_15m_N500								 
 ======================= 
 nsecode		close		per_chg		volume
-BHARATFORG		1834.3		-1.55		726657
-PNBHOUSING		1097.3		-1.49		371565
-TATAELXSI		3684.2		-1.01		291390
-AVANTIFEED		754.0		-2.3		287897
-MANKIND		2819.0		-0.77		139557
-PERSISTENT		6048.5		-0.97		129793
-INDIAMART		1426.8		-0.43		46388
+GODREJPROP		1740.2		-2.37		443582
+TATAELXSI		3685.0		-0.99		293010
+MANKIND		2816.7		-0.85		141309
+NEULANDLAB		23290.0		-0.38		33748
